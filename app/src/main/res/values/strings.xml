@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">
+        Traffic Sign Detector
+    </string>
+
+    <string name="capture_photo">
+        Photo
+    </string>
+
+    <string name="start_recording">
+        Start Recording
+    </string>
+
+    <string name="stop_recording">
+        Stop Recording
+    </string>
+
+    <string name="detector_ready">
+        Ready
+    </string>
+
+    <string name="camera_permission">
+        Camera permission required
+    </string>
+
+    <string name="record_permission">
+        Recording permission required
+    </string>
+
+</resources>
